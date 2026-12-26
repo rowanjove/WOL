@@ -50,7 +50,7 @@
 
 ## ⚡ 5 秒开始游玩
 
-- **在线试玩**：直接浏览器打开 [https://rowanjove.github.io/wheel-of-life/](https://rowanjove.github.io/wheel-of-life/) 即可开玩，无需下载或安装任何插件。
+- **在线试玩**：直接浏览器打开 [https://rowanjove.github.io/WOL/](https://rowanjove.github.io/WOL/) 即可开玩，无需下载或安装任何插件。
 - **离线运行**：Windows 用户下载 Release 压缩包后，双击 `启动游戏.bat` 即可快速开启本地游玩环境。
 
 ---
